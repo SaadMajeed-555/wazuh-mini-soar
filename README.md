@@ -51,7 +51,7 @@ Demo
 [INFO] BLOCKED 192.168.196.128 on Ubuntu-victim (rule 40111)
 [INFO] Skip 192.168.196.128: already blocked at ...
 
-Mini SOAR terminal output
+Mini SOAR terminal output Mini SOAR terminal output 2
 
 3. Discord alert: Discord alert
 

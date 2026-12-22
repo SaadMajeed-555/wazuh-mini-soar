@@ -1,0 +1,6 @@
+# Secrets and runtime files
+config.ini
+blocked_ips.json
+soar.log
+__pycache__/
+ 
